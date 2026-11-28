@@ -1,0 +1,14 @@
+html, body { padding: 0; margin: 0; width: 100%; height: 100%; overflow: hidden; background: #11141c; overscroll-behavior: none; touch-action: none; -webkit-user-select: none; user-select: none; }
+#unity-container { position: fixed; inset: 0; width: 100%; height: 100%; }
+#unity-container.unity-desktop, #unity-container.unity-mobile { width: 100%; height: 100%; }
+#unity-canvas { width: 100%; height: 100%; display: block; background: #141822; touch-action: none; -webkit-touch-callout: none; }
+#unity-loading-bar { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); display: none; text-align: center; }
+#unity-logo { width: 154px; height: 130px; margin: 0 auto; background: url('unity-logo-dark.png') no-repeat center }
+#unity-progress-bar-empty { width: 180px; height: 18px; margin: 12px auto 0; background: rgba(255,255,255,0.14); border-radius: 9px; overflow: hidden; border: 1px solid rgba(255,255,255,0.22); }
+#unity-progress-bar-full { width: 0%; height: 100%; background: linear-gradient(90deg, #ff7b47, #ffd252); border-radius: 9px; transition: width 0.08s linear; }
+#unity-footer { position: fixed; left: 50%; bottom: 8px; transform: translateX(-50%); z-index: 20; display: flex; align-items: center; gap: 8px; padding: 4px 12px; border-radius: 20px; background: rgba(12, 16, 24, 0.58); backdrop-filter: blur(6px); border: 1px solid rgba(255,255,255,0.14); }
+.unity-mobile #unity-footer { display: none; }
+#unity-logo-title-footer { display: none; }
+#unity-build-title { color: #e9eef7; font-family: 'Malgun Gothic', sans-serif; font-size: 12px; font-weight: 600; }
+#unity-fullscreen-button { cursor: pointer; width: 24px; height: 24px; background: url('fullscreen-button.png') no-repeat center / contain; opacity: 0.9; }
+#unity-warning { position: absolute; left: 50%; top: 5%; transform: translate(-50%); background: white; padding: 10px; display: none; z-index: 30; border-radius: 8px; }
